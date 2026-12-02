@@ -2,3 +2,7 @@
 # Only OS clutter and Blender's automatic backup copies are skipped.
 .DS_Store
 *.blend1
+
+# Secrets never tracked.
+.env
+.env.*
