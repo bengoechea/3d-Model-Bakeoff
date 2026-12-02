@@ -1,0 +1,48 @@
+{
+ "front": {
+  "eyeR_c": 10.8,
+  "eyeL_c": 1.9,
+  "nose_tip": 6.2,
+  "subnasale": 7.4,
+  "dimpleR": 61.4,
+  "dimpleL": 24.7,
+  "alaR": 14.8,
+  "alaL": 15.1,
+  "browR": 20.8,
+  "browL": 16.1,
+  "menton": 20.2
+ },
+ "profile_large": {
+  "eyeR_c": 6.3,
+  "nasion": 17.1,
+  "nose_tip": 5.8,
+  "subnasale": 3.0,
+  "upper_lip": 2.1,
+  "lower_lip": 7.7,
+  "sulcus": 6.1,
+  "pogonion": 7.3,
+  "menton": 14.2,
+  "glabella": 12.9,
+  "earlobeR": 5.8
+ },
+ "profile_forest": {
+  "eyeR_c": 9.8,
+  "nasion": 10.0,
+  "nose_tip": 2.4,
+  "subnasale": 5.3,
+  "upper_lip": 7.3,
+  "lower_lip": 7.3,
+  "pogonion": 4.2,
+  "menton": 6.5,
+  "glabella": 7.3
+ },
+ "tv_left": {
+  "eyeR_c": 0.7,
+  "eyeL_c": 2.3,
+  "nose_tip": 3.1,
+  "seam_endR": 7.1,
+  "seam_endL": 4.0,
+  "browR": 5.2,
+  "browL": 7.0
+ }
+}

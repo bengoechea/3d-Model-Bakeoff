@@ -2,6 +2,7 @@
 import json, sys, numpy as np
 from scipy.optimize import least_squares
 HERE=sys.path[0]
+PRIORPX=12.0
 photos=json.load(open(HERE+"/photos.json"))
 def rot(ypr):
     y,p,r=np.radians(ypr)
@@ -26,7 +27,8 @@ def fit(name, lm3d):
             # scale guess: eye-to-menton etc ~ use spread ratio
             spread2=np.ptp(p2,axis=0).max(); spread3=np.ptp(P3,axis=0).max()
             init[3]=spread2/spread3*1.0; init[4]=p2[:,0].mean(); init[5]=p2[:,1].mean()
-            def res(par): return ((project(P3,par)-p2)*w[:,None]).ravel()
+            sig=np.array(ph.get('sig',[8,6,4]),float)
+            def res(par): return np.concatenate([((project(P3,par)-p2)*w[:,None]).ravel(), (par[:3]-np.array(ph['init']))/sig*PRIORPX])
             r=least_squares(res,init,bounds=([-100,-40,-30,1,-1e5,-1e5],[100,40,30,1e5,1e5,1e5]))
             if best is None or r.cost<best.cost: best=r
     par=best.x; pr=project(P3,par); err=np.linalg.norm(pr-p2,axis=1)

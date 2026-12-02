@@ -1,21 +1,304 @@
 {
- "front": {"file":"front-classroom.png","box":[520,280,1020,820],"k":1.6,
-   "lm":{"eyeR_c":[680,427],"eyeL_c":[843,424],"nose_tip":[795,525],"subnasale":[790,540],"seam_c":[780,590],
-         "dimpleR":[657,545],"dimpleL":[868,563],"alaR":[740,520],"alaL":[845,528],"browR":[685,388],"browL":[845,385],"menton":[770,690]},
-   "w":{"menton":0.3,"seam_c":0.7,"dimpleR":0.5,"dimpleL":0.5,"subnasale":0.7},
-   "init":[0,0,0]},
- "profile_large": {"file":"profile-large.webp","box":[60,100,700,720],"k":1.4,
-   "lm":{"eyeR_c":[440,300],"nasion":[562,306],"nose_tip":[616,412],"subnasale":[569,453],"upper_lip":[566,475],"seam_c":[537,519],
-         "lower_lip":[550,537],"sulcus":[544,566],"pogonion":[550,600],"menton":[500,652],"glabella":[566,225],"earlobeR":[110,430]},
-   "w":{"seam_c":0.5,"earlobeR":0.5,"eyeR_c":0.7},
-   "init":[88,0,0]},
- "profile_forest": {"file":"profile-forest.webp","box":[200,130,560,490],"k":2.4,
-   "lm":{"eyeR_c":[447,307],"nasion":[478,290],"nose_tip":[508,347],"subnasale":[488,370],"upper_lip":[490,383],"seam_c":[485,390],
-         "lower_lip":[490,398],"pogonion":[490,427],"menton":[477,453],"glabella":[483,282]},
-   "w":{"seam_c":0.4,"upper_lip":0.6,"lower_lip":0.6,"eyeR_c":0.7},
-   "init":[80,0,0]},
- "tv_left": {"file":"tv-threequarter-left-1983.webp","box":[500,0,830,340],"k":2.8,
-   "lm":{"eyeR_c":[594,169],"eyeL_c":[671,169],"nose_tip":[627,210],"seam_c":[631,250],"seam_endR":[602,240],"seam_endL":[661,252],"browR":[594,144],"browL":[671,146]},
-   "w":{"seam_endR":0.5,"seam_endL":0.5,"seam_c":0.6},
-   "init":[-8,0,0]}
+ "front": {
+  "file": "front-classroom.png",
+  "box": [
+   520,
+   280,
+   1020,
+   820
+  ],
+  "k": 1.6,
+  "lm": {
+   "eyeR_c": [
+    680,
+    427
+   ],
+   "eyeL_c": [
+    843,
+    424
+   ],
+   "nose_tip": [
+    795,
+    525
+   ],
+   "subnasale": [
+    790,
+    540
+   ],
+   "seam_c": [
+    780,
+    590
+   ],
+   "dimpleR": [
+    657,
+    545
+   ],
+   "dimpleL": [
+    868,
+    563
+   ],
+   "alaR": [
+    740,
+    520
+   ],
+   "alaL": [
+    845,
+    528
+   ],
+   "browR": [
+    685,
+    388
+   ],
+   "browL": [
+    845,
+    385
+   ],
+   "menton": [
+    770,
+    690
+   ]
+  },
+  "w": {
+   "menton": 0.3,
+   "seam_c": 0.7,
+   "dimpleR": 0.1,
+   "dimpleL": 0.1,
+   "subnasale": 0.7
+  },
+  "init": [
+   0,
+   0,
+   0
+  ],
+  "sig": [
+   8,
+   6,
+   4
+  ],
+  "edges": {
+   "rows": [
+    460,
+    510,
+    560,
+    610,
+    660
+   ],
+   "left": [
+    617,
+    615,
+    617,
+    635,
+    665
+   ],
+   "right": [
+    888,
+    890,
+    882,
+    875,
+    850
+   ]
+  }
+ },
+ "profile_large": {
+  "file": "profile-large.webp",
+  "box": [
+   60,
+   100,
+   700,
+   720
+  ],
+  "k": 1.4,
+  "lm": {
+   "eyeR_c": [
+    440,
+    300
+   ],
+   "nasion": [
+    562,
+    306
+   ],
+   "nose_tip": [
+    616,
+    412
+   ],
+   "subnasale": [
+    569,
+    453
+   ],
+   "upper_lip": [
+    566,
+    475
+   ],
+   "seam_c": [
+    537,
+    519
+   ],
+   "lower_lip": [
+    550,
+    537
+   ],
+   "sulcus": [
+    544,
+    566
+   ],
+   "pogonion": [
+    550,
+    600
+   ],
+   "menton": [
+    500,
+    652
+   ],
+   "glabella": [
+    566,
+    225
+   ],
+   "earlobeR": [
+    110,
+    430
+   ]
+  },
+  "w": {
+   "seam_c": 0.5,
+   "earlobeR": 0.5,
+   "eyeR_c": 0.7
+  },
+  "init": [
+   88,
+   0,
+   0
+  ],
+  "sig": [
+   6,
+   8,
+   5
+  ]
+ },
+ "profile_forest": {
+  "file": "profile-forest.webp",
+  "box": [
+   200,
+   130,
+   560,
+   490
+  ],
+  "k": 2.4,
+  "lm": {
+   "eyeR_c": [
+    447,
+    307
+   ],
+   "nasion": [
+    478,
+    290
+   ],
+   "nose_tip": [
+    508,
+    347
+   ],
+   "subnasale": [
+    488,
+    370
+   ],
+   "upper_lip": [
+    490,
+    383
+   ],
+   "seam_c": [
+    485,
+    390
+   ],
+   "lower_lip": [
+    490,
+    398
+   ],
+   "pogonion": [
+    490,
+    427
+   ],
+   "menton": [
+    477,
+    453
+   ],
+   "glabella": [
+    483,
+    282
+   ]
+  },
+  "w": {
+   "seam_c": 0.4,
+   "upper_lip": 0.6,
+   "lower_lip": 0.6,
+   "eyeR_c": 0.7
+  },
+  "init": [
+   80,
+   0,
+   0
+  ],
+  "sig": [
+   8,
+   8,
+   5
+  ]
+ },
+ "tv_left": {
+  "file": "tv-threequarter-left-1983.webp",
+  "box": [
+   500,
+   0,
+   830,
+   340
+  ],
+  "k": 2.8,
+  "lm": {
+   "eyeR_c": [
+    594,
+    169
+   ],
+   "eyeL_c": [
+    671,
+    169
+   ],
+   "nose_tip": [
+    627,
+    210
+   ],
+   "seam_c": [
+    631,
+    250
+   ],
+   "seam_endR": [
+    602,
+    240
+   ],
+   "seam_endL": [
+    661,
+    252
+   ],
+   "browR": [
+    594,
+    144
+   ],
+   "browL": [
+    671,
+    146
+   ]
+  },
+  "w": {
+   "seam_endR": 0.5,
+   "seam_endL": 0.5,
+   "seam_c": 0.6
+  },
+  "init": [
+   -8,
+   0,
+   0
+  ],
+  "sig": [
+   12,
+   8,
+   5
+  ]
+ }
 }

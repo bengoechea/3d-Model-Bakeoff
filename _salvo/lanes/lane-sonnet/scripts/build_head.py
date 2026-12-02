@@ -152,6 +152,7 @@ def main():
     T = tri_faces(faces); N = C.vnormals(V,T); rad=V.copy(); rad[:,2]=0
     if (N*rad).sum() < 0: faces=[f[::-1] for f in faces]
     head = make_obj("Skin_HeadBust", V, faces)
+    np.save(OUT.replace('.blend','_skin.npy'), np.column_stack([V[:,0], -V[:,1], V[:,2]]))
     # eyes
     for sgn,nm in ((1,"Eye_L"),(-1,"Eye_R")):
         bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=32, radius=P.EYE['R'], location=(P.EYE['c'][0]*sgn, -P.EYE['c'][1], P.EYE['c'][2]))
@@ -172,16 +173,15 @@ def main():
             return [float(V[k,0]), float(-V[k,1]), float(V[k,2])]
         lm = {}
         zc = P.EYE['c'][2]
-        lm['eyeL_c'] = [P.EYE['c'][0], -(P.EYE['c'][1]+P.EYE['R']), zc]
-        lm['eyeR_c'] = [-P.EYE['c'][0], -(P.EYE['c'][1]+P.EYE['R']), zc]
+        lm['eyeL_c'] = [P.EYE['c'][0], -P.EYE['c'][1], zc]
+        lm['eyeR_c'] = [-P.EYE['c'][0], -P.EYE['c'][1], zc]
         # nose tip: max forward near midline
         m = (np.abs(V[:,0])<0.006)&(V[:,2]>-0.045)&(V[:,2]<-0.02)
         idx=np.where(m)[0]; k=idx[np.argmax(V[idx,1])]; lm['nose_tip']=[float(V[k,0]),float(-V[k,1]),float(V[k,2])]
-        lm['nasion']=surf(0,0.0); lm['glabella']=surf(0,0.022); lm['subnasale']=surf(0,-0.0447,0.002)
+        lm['nasion']=surf(0,0.0); lm['glabella']=surf(0,0.022); lm['subnasale']=surf(0,-0.0455,0.002)
         lm['upper_lip']=surf(0,-0.0535,0.002); lm['seam_c']=surf(0,-0.0665,0.0015)
-        lm['lower_lip']=surf(0,-0.0722,0.0015); lm['sulcus']=surf(0,-0.0790,0.002); lm['pogonion']=surf(0,-0.093,0.002)
-        m=(np.abs(V[:,0])<0.006)&(V[:,2]<-0.09)&(V[:,2]>-0.118)&(V[:,1]>0.085); idx=np.where(m)[0]; k=idx[np.argmin(V[idx,2])]
-        lm['menton']=[float(V[k,0]),float(-V[k,1]),float(V[k,2])]
+        lm['lower_lip']=surf(0,-0.0722,0.0015); lm['sulcus']=surf(0,-0.0790,0.002); lm["pogonion"]=surf(0,-0.0895,0.002)
+        lm['menton']=surf(0,-0.1028,0.0015)
         lm['seam_endL']=surf(0.028,-0.0645,0.002); lm['seam_endR']=surf(-0.028,-0.0645,0.002)
         lm['dimpleL']=surf(0.042,-0.067,0.003); lm['dimpleR']=surf(-0.042,-0.067,0.003)
         lm['alaL']=surf(0.0195,-0.0385,0.002); lm['alaR']=surf(-0.0195,-0.0385,0.002)
