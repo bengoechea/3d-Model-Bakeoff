@@ -1,0 +1,76 @@
+{
+  "title": "Feynman 3D bakeoff \u2014 model review",
+  "subtitle": "Compare. Mark a region. Direct your agent.",
+  "feedbackEndpoint": "/feedback",
+  "clay": true,
+  "defaultModel": "sonnet_round2_clay_smile.glb",
+  "photos": [
+    {
+      "name": "front-classroom.png",
+      "url": "/Feynman%203D%20Rebuild%20Baton/01-fitting-photos/front-classroom.png",
+      "group": "Fitting"
+    },
+    {
+      "name": "profile-forest.webp",
+      "url": "/Feynman%203D%20Rebuild%20Baton/01-fitting-photos/profile-forest.webp",
+      "group": "Fitting"
+    },
+    {
+      "name": "profile-large.webp",
+      "url": "/Feynman%203D%20Rebuild%20Baton/01-fitting-photos/profile-large.webp",
+      "group": "Fitting"
+    },
+    {
+      "name": "tv-threequarter-left-1983.webp",
+      "url": "/Feynman%203D%20Rebuild%20Baton/01-fitting-photos/tv-threequarter-left-1983.webp",
+      "group": "Fitting"
+    },
+    {
+      "name": "lecture-hall-profile.png",
+      "url": "/Feynman%203D%20Rebuild%20Baton/02-reserved-review-photos/lecture-hall-profile.png",
+      "group": "Reserved review"
+    },
+    {
+      "name": "threequarter-classroom.jpg",
+      "url": "/Feynman%203D%20Rebuild%20Baton/02-reserved-review-photos/threequarter-classroom.jpg",
+      "group": "Reserved review"
+    },
+    {
+      "name": "front-older-hand.jpg",
+      "url": "/Feynman%203D%20Rebuild%20Baton/03-supplemental-photos/front-older-hand.jpg",
+      "group": "Supplemental"
+    },
+    {
+      "name": "tv-front-1983.jpg",
+      "url": "/Feynman%203D%20Rebuild%20Baton/03-supplemental-photos/tv-front-1983.jpg",
+      "group": "Supplemental"
+    },
+    {
+      "name": "era-look-painting.jpg",
+      "url": "/Feynman%203D%20Rebuild%20Baton/04-art-direction/era-look-painting.jpg",
+      "group": "Art direction"
+    }
+  ],
+  "models": [
+    {
+      "name": "haiku_v1_final.glb",
+      "url": "/review/models/haiku_v1_final.glb",
+      "note": "Haiku lane, frozen v1"
+    },
+    {
+      "name": "sonnet_round1_clay_neutral.glb",
+      "url": "/review/models/sonnet_round1_clay_neutral.glb",
+      "note": "Sonnet before Opus's orders"
+    },
+    {
+      "name": "sonnet_round2_clay_neutral.glb",
+      "url": "/review/models/sonnet_round2_clay_neutral.glb",
+      "note": "Sonnet after Opus round 1, neutral face"
+    },
+    {
+      "name": "sonnet_round2_clay_smile.glb",
+      "url": "/review/models/sonnet_round2_clay_smile.glb",
+      "note": "Sonnet after Opus round 1, classroom smile"
+    }
+  ]
+}

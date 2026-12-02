@@ -1,0 +1,60 @@
+{
+ "note": "c00 initial anthropometric guess + profile-large midline",
+ "C": [0, 0.0, -0.015], "subdiv": 7, "warp_k": 0.55, "warp_axis": [0, -1, -0.25],
+ "env": {"ax": 0.077, "ayF": 0.088, "ayB": 0.110, "azT": 0.140, "azB": 0.125},
+ "profile": {"src": "profile-large", "s": 3360, "nasion_model": [-0.085, 0.003], "rot_deg": 0,
+   "order": ["forehead", "@nasion", "nose_bridge_to_tip", "nose_underside", "@subnasale", "lips", "chin", "@menton"],
+   "underchin": [[0.012, -0.004], [0.026, -0.008], [0.040, -0.011], [0.050, -0.016], [0.056, -0.040], [0.058, -0.070]],
+   "ramp_top": 0.012, "ramp_bot": 0.015, "smooth": 3.0, "edits": []},
+ "ww": [[0.08, 0.9], [0.03, 0.8], [0.0, 0.7], [-0.03, 0.6], [-0.06, 0.5], [-0.09, 0.42], [-0.12, 0.45]],
+ "nose": {"nw": [[0.0, 0.06], [-0.015, 0.075], [-0.03, 0.10], [-0.04, 0.13], [-0.05, 0.17]], "pow": 2.0, "top_below_nasion": 0.004, "base_setback": 0.0},
+ "kx": {"a": 0.035, "b": 0.055, "R": [[0.08, 1.0], [0.02, 0.95], [-0.02, 0.85], [-0.05, 0.75], [-0.08, 0.6], [-0.12, 0.5]],
+                                 "L": [[0.08, 1.0], [0.02, 0.95], [-0.02, 0.85], [-0.05, 0.75], [-0.08, 0.6], [-0.12, 0.5]]},
+ "grabs": [
+   {"name": "brow_ridge", "c": [0.03, -0.09, 0.018], "r": [0.02, 0.03, 0.006], "d": [0, -0.003, 0], "mirror": true},
+   {"name": "malar", "c": [0.048, -0.07, -0.012], "r": [0.014, 0.03, 0.012], "d": [0.002, -0.003, 0], "mirror": true}
+ ],
+ "eye": {"x": 0.0315, "z": 0.0, "r": 0.0122, "y_center": -0.0553, "sock_rx": 0.020, "sock_rz": 0.013, "sock_depth": 0.022,
+         "lid_t": 0.0012, "lid_thick_up": 0.5, "cornea_r": 0.0078, "cornea_bulge": 0.0015},
+ "expr": {
+  "neutral": {
+   "eye": {"w": 0.0145, "up": 0.0048, "dn": 0.0035, "tilt": 0.0, "dz": 0.0, "pow": 0.7},
+   "mouth": {"corner_r": [-0.026, -0.060], "corner_l": [0.026, -0.061], "stomion_z": -0.062, "groove": 0.0018, "groove_w": 0.0009,
+             "h_up": 0.006, "h_lo": 0.008, "lip_up": 0.0015, "lip_lo": 0.0025, "pocket": 0.002, "pocket_r": 0.004,
+             "sulcus": {"d": 0.003, "h": 0.016, "w": 0.005}},
+   "folds": [{"name": "nasolabial", "poly": [[0.019, -0.032], [0.030, -0.042], [0.042, -0.052], [0.050, -0.066], [0.052, -0.080]],
+              "crease": 0.001, "w": 0.0015, "bulge": 0.001, "w2": 0.004}],
+   "grabs": []
+  },
+  "smile": {
+   "eye": {"w": 0.0145, "up": 0.0035, "dn": 0.0018, "tilt": 0.0, "dz": 0.0004, "pow": 0.7},
+   "mouth": {"corner_r": [-0.039, -0.047], "corner_l": [0.036, -0.052], "stomion_z": -0.061, "groove": 0.0018, "groove_w": 0.0009,
+             "h_up": 0.004, "h_lo": 0.006, "lip_up": 0.001, "lip_lo": 0.0015, "pocket": 0.004, "pocket_r": 0.004,
+             "sulcus": {"d": 0.003, "h": 0.014, "w": 0.005}},
+   "folds": [{"name": "nasolabial", "poly": [[0.019, -0.032], [0.030, -0.042], [0.042, -0.052], [0.050, -0.066], [0.052, -0.080]],
+              "crease": 0.0025, "w": 0.0015, "bulge": 0.003, "w2": 0.004}],
+   "grabs": [{"name": "cheek_apple", "c": [0.036, -0.08, -0.025], "r": [0.014, 0.03, 0.012], "d": [0, -0.003, 0.002], "mirror": true}]
+  }
+ },
+ "smile_value": 1.0,
+ "neck": {"z0": -0.21, "z1": -0.04, "nr": 24, "hw": [[-0.21, 0.062], [-0.04, 0.056]], "hd": [[-0.21, 0.062], [-0.04, 0.058]],
+          "yc": [[-0.21, 0.012], [-0.04, 0.02]], "n": [[-0.2, 2.2], [0, 2.2]]},
+ "torso": {"z0": -0.5, "z1": -0.16, "nr": 40,
+   "hw": [[-0.5, 0.2], [-0.32, 0.212], [-0.27, 0.212], [-0.235, 0.2], [-0.21, 0.178], [-0.19, 0.15], [-0.175, 0.11], [-0.16, 0.068]],
+   "hd": [[-0.5, 0.12], [-0.3, 0.12], [-0.2, 0.1], [-0.16, 0.068]], "yc": [[-0.5, 0.01], [-0.16, 0.014]], "n": [[-0.5, 3], [-0.2, 2.6], [-0.16, 2.2]]},
+ "ear": {"y": 0.012, "z": -0.012, "t": 0.008, "w": 0.017, "h": 0.031, "cup": 0.004, "tilt": -12, "flare": 18, "gap": 0.0},
+ "views": {
+  "front-classroom": {"crop": [400, 60, 1140, 860], "scale": 1.0, "fpx": 3000, "init": {"yaw": 0, "elev": 0, "roll": 0, "D": 2.5},
+     "fit": ["yaw", "elev", "roll", "D", "a", "b"], "yaw_sigma": 10, "elev_sigma": 10, "target": [0, -0.06, -0.03],
+     "pins": {"eye_right": 1, "eye_left": 1, "nose_tip": 0.5, "subnasale": 0.6, "mouth_corner_right": 0.3, "mouth_corner_left": 0.3, "stomion_upper": 0.4, "menton": 0.3}},
+  "profile-large": {"crop": [250, 0, 850, 675], "scale": 1.0, "fpx": 2400, "init": {"yaw": -88, "elev": 0, "roll": 0, "D": 0.71},
+     "fit": ["roll", "D", "a", "b"], "target": [0, -0.06, -0.03],
+     "pins": {"glabella": 0.7, "nasion": 0.6, "nose_tip": 0.8, "subnasale": 0.7, "chin_groove": 0.4, "chin": 0.7, "menton": 0.5}},
+  "profile-forest": {"crop": [330, 150, 610, 500], "scale": 2.0, "fpx": 2000, "init": {"yaw": -78, "elev": 0, "roll": 0, "D": 1.43},
+     "fit": ["roll", "D", "a", "b"], "target": [0, -0.06, -0.03],
+     "pins": {"glabella": 0.7, "nasion": 0.5, "nose_tip": 0.8, "subnasale": 0.7, "chin_groove": 0.2, "chin": 0.3, "menton": 0.3}},
+  "tv-threequarter-left-1983": {"crop": [520, 60, 800, 340], "scale": 2.5, "fpx": 2560, "init": {"yaw": 25, "elev": 0, "roll": 0, "D": 1.83},
+     "fit": ["yaw", "elev", "roll", "D", "a", "b"], "yaw_sigma": 15, "elev_sigma": 10, "target": [0, -0.06, -0.03],
+     "pins": {"eye_right": 1, "eye_left": 1, "nose_tip": 0.6, "subnasale": 0.6, "mouth_corner_right": 0.2, "mouth_corner_left": 0.2, "ear_outer_left": 0.5, "menton": 0.1}}
+ }
+}

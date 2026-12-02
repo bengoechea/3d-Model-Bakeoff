@@ -1,0 +1,150 @@
+{
+ "front-classroom": {
+  "cheek_right": {
+   "mean_signed": 9.1,
+   "mean_abs": 9.1,
+   "max": 24.0,
+   "thirds": [
+    18.7,
+    6.1,
+    3.2
+   ]
+  },
+  "cheek_left": {
+   "mean_signed": 23.6,
+   "mean_abs": 23.6,
+   "max": 28.2,
+   "thirds": [
+    27.0,
+    25.5,
+    18.4
+   ]
+  }
+ },
+ "profile-large": {
+  "forehead": {
+   "mean_signed": 6.3,
+   "mean_abs": 13.3,
+   "max": 59.1,
+   "thirds": [
+    29.2,
+    -1.0,
+    -8.9
+   ]
+  },
+  "nose_bridge_to_tip": {
+   "mean_signed": -3.7,
+   "mean_abs": 4.4,
+   "max": 10.5,
+   "thirds": [
+    -8.6,
+    -2.3,
+    -0.2
+   ]
+  },
+  "nose_underside": {
+   "mean_signed": -2.1,
+   "mean_abs": 2.6,
+   "max": 4.2,
+   "thirds": [
+    -3.7,
+    -2.9,
+    0.2
+   ]
+  },
+  "lips": {
+   "mean_signed": -4.2,
+   "mean_abs": 4.7,
+   "max": 9.6,
+   "thirds": [
+    0.2,
+    -6.8,
+    -5.9
+   ]
+  },
+  "chin": {
+   "mean_signed": -1.8,
+   "mean_abs": 2.4,
+   "max": 9.8,
+   "thirds": [
+    -3.4,
+    0.7,
+    -2.5
+   ]
+  }
+ },
+ "profile-forest": {
+  "forehead": {
+   "mean_signed": -1.1,
+   "mean_abs": 1.7,
+   "max": 5.1,
+   "thirds": [
+    0.6,
+    0.2,
+    -3.9
+   ]
+  },
+  "nose_bridge_to_tip": {
+   "mean_signed": -2.4,
+   "mean_abs": 2.9,
+   "max": 6.5,
+   "thirds": [
+    -5.7,
+    -1.3,
+    -0.5
+   ]
+  },
+  "nose_underside": {
+   "mean_signed": 1.6,
+   "mean_abs": 1.7,
+   "max": 3.4,
+   "thirds": [
+    -0.0,
+    1.3,
+    3.1
+   ]
+  },
+  "lips": {
+   "mean_signed": -1.9,
+   "mean_abs": 3.6,
+   "max": 5.9,
+   "thirds": [
+    2.6,
+    -5.0,
+    -3.2
+   ]
+  },
+  "chin": {
+   "mean_signed": -3.0,
+   "mean_abs": 3.0,
+   "max": 5.2,
+   "thirds": [
+    -3.1,
+    -1.7,
+    -4.1
+   ]
+  },
+  "under_chin": {
+   "mean_signed": -0.9,
+   "mean_abs": 1.6,
+   "max": 5.4,
+   "thirds": [
+    -3.8,
+    -0.9,
+    1.0
+   ]
+  }
+ },
+ "tv-threequarter-left-1983": {
+  "far_cheek_and_jaw_right": {
+   "mean_signed": -2.7,
+   "mean_abs": 2.8,
+   "max": 7.0,
+   "thirds": [
+    -0.6,
+    -1.7,
+    -5.4
+   ]
+  }
+ }
+}

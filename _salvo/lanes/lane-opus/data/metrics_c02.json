@@ -1,0 +1,204 @@
+{
+ "front-classroom": {
+  "contours": {
+   "cheek_right": {
+    "mean_signed": 1.55,
+    "mean_abs": 8.86,
+    "max_abs": 14.41,
+    "n": 47
+   },
+   "cheek_left": {
+    "mean_signed": 38.2,
+    "mean_abs": 38.2,
+    "max_abs": 39.86,
+    "n": 44
+   }
+  },
+  "pins": {
+   "eye_right": 0.74,
+   "eye_left": 1.39,
+   "nose_tip": 5.43,
+   "subnasale": 15.48,
+   "mouth_corner_right": 2.94,
+   "mouth_corner_left": 2.11,
+   "stomion_upper": 2.37,
+   "menton": 0.26
+  },
+  "rms_w": 6.17,
+  "crop": [
+   400,
+   60,
+   1140,
+   860
+  ],
+  "scale": 1.0,
+  "cam": {
+   "yaw": 3.343005323530888,
+   "elev": 5.603403628834447,
+   "roll": 1.1029815490192623,
+   "D": 1.1419483839707207,
+   "a": 0.00449865785775672,
+   "b": -0.21552857176447823
+  }
+ },
+ "profile-large": {
+  "contours": {
+   "forehead": {
+    "mean_signed": -3.02,
+    "mean_abs": 3.18,
+    "max_abs": 13.24,
+    "n": 103
+   },
+   "nose_bridge_to_tip": {
+    "mean_signed": -1.0,
+    "mean_abs": 1.24,
+    "max_abs": 2.26,
+    "n": 66
+   },
+   "nose_underside": {
+    "mean_signed": -0.87,
+    "mean_abs": 1.27,
+    "max_abs": 2.61,
+    "n": 33
+   },
+   "lips": {
+    "mean_signed": -1.54,
+    "mean_abs": 3.06,
+    "max_abs": 10.07,
+    "n": 64
+   },
+   "chin": {
+    "mean_signed": 0.58,
+    "mean_abs": 0.71,
+    "max_abs": 1.98,
+    "n": 40
+   }
+  },
+  "pins": {
+   "glabella": 1.1,
+   "nasion": 0.31,
+   "nose_tip": 0.91,
+   "subnasale": 2.86,
+   "chin_groove": 0.74,
+   "chin": 1.47,
+   "menton": 1.26
+  },
+  "rms_w": 1.49,
+  "crop": [
+   250,
+   0,
+   850,
+   675
+  ],
+  "scale": 1.0,
+  "cam": {
+   "yaw": -88.0,
+   "elev": 0.0,
+   "roll": -0.2965429319246241,
+   "D": 0.7127746517164312,
+   "a": 0.03838186031123141,
+   "b": 0.013751146230946407
+  }
+ },
+ "profile-forest": {
+  "contours": {
+   "forehead": {
+    "mean_signed": 0.6,
+    "mean_abs": 1.4,
+    "max_abs": 2.6,
+    "n": 31
+   },
+   "nose_bridge_to_tip": {
+    "mean_signed": -1.84,
+    "mean_abs": 1.96,
+    "max_abs": 3.4,
+    "n": 26
+   },
+   "nose_underside": {
+    "mean_signed": 1.69,
+    "mean_abs": 1.69,
+    "max_abs": 3.1,
+    "n": 11
+   },
+   "lips": {
+    "mean_signed": -0.34,
+    "mean_abs": 2.98,
+    "max_abs": 6.11,
+    "n": 30
+   },
+   "chin": {
+    "mean_signed": -2.1,
+    "mean_abs": 2.1,
+    "max_abs": 3.92,
+    "n": 22
+   },
+   "under_chin": {
+    "mean_signed": 0.47,
+    "mean_abs": 1.34,
+    "max_abs": 2.83,
+    "n": 8
+   }
+  },
+  "pins": {
+   "glabella": 1.6,
+   "nasion": 3.71,
+   "nose_tip": 4.26,
+   "subnasale": 5.29,
+   "chin_groove": 3.26,
+   "chin": 3.11,
+   "menton": 1.63
+  },
+  "rms_w": 3.73,
+  "crop": [
+   330,
+   150,
+   610,
+   500
+  ],
+  "scale": 2.0,
+  "cam": {
+   "yaw": -78.0,
+   "elev": 0.0,
+   "roll": -5.082489577272335,
+   "D": 1.4853869122979675,
+   "a": 0.03660279400423065,
+   "b": -0.17344553625747178
+  }
+ },
+ "tv-threequarter-left-1983": {
+  "contours": {
+   "far_cheek_and_jaw_right": {
+    "mean_signed": 1.83,
+    "mean_abs": 1.83,
+    "max_abs": 3.73,
+    "n": 28
+   }
+  },
+  "pins": {
+   "eye_right": 3.8,
+   "eye_left": 0.92,
+   "nose_tip": 1.81,
+   "subnasale": 4.57,
+   "mouth_corner_right": 19.87,
+   "mouth_corner_left": 20.9,
+   "ear_outer_left": 1.27,
+   "menton": 18.04
+  },
+  "rms_w": 7.39,
+  "crop": [
+   520,
+   60,
+   800,
+   340
+  ],
+  "scale": 2.5,
+  "cam": {
+   "yaw": 15.896976644805461,
+   "elev": -6.267201805916075,
+   "roll": 0.7762739064439913,
+   "D": 2.028635810167897,
+   "a": -0.09612192256176516,
+   "b": -0.06299832600657956
+  }
+ }
+}

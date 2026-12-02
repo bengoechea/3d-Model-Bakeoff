@@ -5,14 +5,14 @@ import fit_cam as F
 TAG, CAMS, LM = sys.argv[1], sys.argv[2], sys.argv[3]; views = sys.argv[4:]
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PH = "/Users/kenbengoetxea/Project Management/Core-Functions/3D-Model-Bakeoff/Feynman 3D Rebuild Baton/01-fitting-photos/"
-cams = json.load(open(CAMS)); lm = json.load(open(LM)); photos = F.photos
+cams = json.load(open(CAMS)); lmN = json.load(open(LM)); lmS = json.load(open(LM.replace('_lm.json','_lmS.json'))); photos = F.photos
 for v in views:
-    ph = photos[v]; c = cams[v]; box = ph['box']; k = ph['k']; W,H = c['size']
+    ph = photos[v]; c = cams[v]; lm = F.blend(lmN,lmS,ph.get('expr',0.0)); box = ph['box']; k = ph['k']; W,H = c['size']
     im = cv2.imread(PH+ph['file'], cv2.IMREAD_COLOR)
     if im is None:
         from PIL import Image; im = cv2.cvtColor(np.array(Image.open(PH+ph['file']).convert('RGB')), cv2.COLOR_RGB2BGR)
     crop = im[box[1]:box[3], box[0]:box[2]]; crop = cv2.resize(crop, (W,H), interpolation=cv2.INTER_CUBIC)
-    r = cv2.imread(f"{ROOT}/renders/{TAG}_{v}_clay.png", cv2.IMREAD_UNCHANGED)
+    r = cv2.imread(f"{ROOT}/renders/{TAG}_{v}_{os.environ.get('MODE','clay')}.png", cv2.IMREAD_UNCHANGED)
     if r is None: continue
     a = r[:,:,3:4].astype(float)/255; bg = np.full((H,W,3), 128, np.uint8)
     model = (r[:,:,:3]*a + bg*(1-a)).astype(np.uint8)
@@ -33,4 +33,4 @@ for v in views:
     pw = PW; sc = pw/W
     panels = (crop, model) if P2 else (crop, model, ov)
     row = np.hstack([cv2.resize(x,(pw,int(H*sc))) for x in panels])
-    out = f"{ROOT}/renders/{TAG}_{v}_comp{'2' if P2 else ''}.jpg"; cv2.imwrite(out, row, [cv2.IMWRITE_JPEG_QUALITY, 85]); print(out, row.shape)
+    out = f"{ROOT}/renders/{TAG}_{v}_{os.environ.get('MODE','clay')}comp{'2' if P2 else ''}.jpg"; cv2.imwrite(out, row, [cv2.IMWRITE_JPEG_QUALITY, 85]); print(out, row.shape)

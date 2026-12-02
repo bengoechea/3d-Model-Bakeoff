@@ -14,6 +14,8 @@ def project(P3,par):
     R=rot(par[:3]); s,tx,ty=par[3:]
     q=(R@P3.T).T
     return np.column_stack([tx+s*q[:,0], ty-s*q[:,2]])
+def blend(lmN, lmS, v):
+    return {n:(None if lmN.get(n) is None else (np.array(lmN[n])+v*(np.array(lmS.get(n,lmN[n]))-np.array(lmN[n]))).tolist()) for n in lmN}
 def fit(name, lm3d):
     ph=photos[name]; box=ph['box']; k=ph['k']
     names=[n for n in ph['lm'] if n in lm3d and lm3d[n] is not None]
@@ -34,9 +36,9 @@ def fit(name, lm3d):
     par=best.x; pr=project(P3,par); err=np.linalg.norm(pr-p2,axis=1)
     return dict(ypr=par[:3].tolist(),s=float(par[3]),t=[float(par[4]),float(par[5])],size=[W,H]), dict(zip(names,(err/k).round(1).tolist())), dict(zip(names,pr.round(1).tolist())), p2
 if __name__=="__main__":
-    lm=json.load(open(sys.argv[1])); out=sys.argv[2]
+    lmN=json.load(open(sys.argv[1])); lmSf=json.load(open(sys.argv[1].replace('_lm.json','_lmS.json'))); out=sys.argv[2]
     cams={}; allerr={}
     for n in photos:
-        c,e,pr,_=fit(n,lm); cams[n]=c; allerr[n]=e
+        lm=blend(lmN,lmSf,photos[n].get('expr',0.0)); c,e,pr,_=fit(n,lm); cams[n]=c; cams[n]['expr']=photos[n].get('expr',0.0); allerr[n]=e
         print(n,"ypr",np.round(c['ypr'],1),"s",round(c['s']),"mean err(orig px)",round(float(np.mean(list(e.values()))),1)," ",e)
     json.dump(cams,open(out,'w'),indent=1); json.dump(allerr,open(out.replace('.json','_err.json'),'w'),indent=1)

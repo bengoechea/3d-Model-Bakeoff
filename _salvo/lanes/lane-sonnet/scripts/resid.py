@@ -1,9 +1,9 @@
 import sys, json, numpy as np, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fit_cam as F
-lm=json.load(open(sys.argv[1])); cams=json.load(open(sys.argv[2]))
+lmN=json.load(open(sys.argv[1])); lmS=json.load(open(sys.argv[1].replace('_lm.json','_lmS.json'))); cams=json.load(open(sys.argv[2]))
 for n,ph in F.photos.items():
-    c=cams[n]; par=np.array(c['ypr']+[c['s']]+c['t']); box=ph['box']; k=ph['k']
+    lm=F.blend(lmN,lmS,F.photos[n].get('expr',0.0)); c=cams[n]; par=np.array(c['ypr']+[c['s']]+c['t']); box=ph['box']; k=ph['k']
     names=[a for a in ph['lm'] if lm.get(a)]
     pr=F.project(np.array([lm[a] for a in names]),par)
     out=[]

@@ -10,23 +10,23 @@
   "k": 1.6,
   "lm": {
    "eyeR_c": [
-    680,
+    685,
     427
    ],
    "eyeL_c": [
-    843,
-    424
+    853,
+    428
    ],
    "nose_tip": [
-    795,
-    525
+    763,
+    522
    ],
    "subnasale": [
-    790,
-    540
+    765,
+    544
    ],
    "seam_c": [
-    780,
+    762,
     590
    ],
    "dimpleR": [
@@ -54,26 +54,40 @@
     385
    ],
    "menton": [
-    770,
-    690
+    765,
+    721
+   ],
+   "seam_endR": [
+    659,
+    552
+   ],
+   "seam_endL": [
+    859,
+    565
    ]
   },
   "w": {
-   "menton": 0.3,
-   "seam_c": 0.7,
-   "dimpleR": 0.1,
-   "dimpleL": 0.1,
-   "subnasale": 0.7
+   "menton": 0.5,
+   "seam_c": 0.6,
+   "dimpleR": 0.0,
+   "dimpleL": 0.0,
+   "subnasale": 0.7,
+   "seam_endR": 0.4,
+   "seam_endL": 0.4,
+   "alaR": 0.0,
+   "alaL": 0.0,
+   "browR": 0.5,
+   "browL": 0.5
   },
   "init": [
-   0,
-   0,
-   0
+   3,
+   5.6,
+   1.1
   ],
   "sig": [
-   8,
-   6,
-   4
+   4,
+   5,
+   3
   ],
   "edges": {
    "rows": [
@@ -97,7 +111,8 @@
     875,
     850
    ]
-  }
+  },
+  "expr": 1.0
  },
  "profile_large": {
   "file": "profile-large.webp",
@@ -172,7 +187,8 @@
    6,
    8,
    5
-  ]
+  ],
+  "expr": 0.5
  },
  "profile_forest": {
   "file": "profile-forest.webp",
@@ -240,7 +256,8 @@
    8,
    8,
    5
-  ]
+  ],
+  "expr": 0.5
  },
  "tv_left": {
   "file": "tv-threequarter-left-1983.webp",
@@ -299,6 +316,7 @@
    12,
    8,
    5
-  ]
+  ],
+  "expr": 0.7
  }
 }
