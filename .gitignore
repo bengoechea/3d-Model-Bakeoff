@@ -1,0 +1,35 @@
+# Third-party reference photos: private fitting reference, no redistribution right.
+Feynman 3D Rebuild Baton/01-fitting-photos/
+Feynman 3D Rebuild Baton/02-reserved-review-photos/
+Feynman 3D Rebuild Baton/03-supplemental-photos/
+Feynman 3D Rebuild Baton/04-art-direction/
+Feynman 3D Rebuild Baton/Fitting Photos Contact Sheet.jpg
+
+# Lane outputs: text only by default. Binaries are added per lane once it is
+# frozen and checked for embedded photo pixels.
+_salvo/lanes/**
+!_salvo/lanes/**/
+!_salvo/lanes/**/*.py
+!_salvo/lanes/**/*.md
+!_salvo/lanes/**/*.json
+!_salvo/lanes/**/*.sh
+
+# Raster images held everywhere: comparison sheets embed the photos.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.exr
+*.bmp
+*.npy
+*.npz
+
+*.blend1
+_salvo/probe/
+.DS_Store
+
+# lane-haiku: frozen 2026-12-02, checked — 0 image datablocks in every .blend, 0 images in the GLB.
+!_salvo/lanes/lane-haiku/**/*.blend
+!_salvo/lanes/lane-haiku/**/*.glb
